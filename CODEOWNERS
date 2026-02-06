@@ -1,0 +1,5 @@
+# CODEOWNERS file for JWT-AZURE-PROJ
+# Default code reviewers - automatically requested on every pull request
+
+# Kavya reviews all code changes
+*       @KavyaPasangula
